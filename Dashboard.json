@@ -1,0 +1,1016 @@
+[
+    {
+        "id": "a4c4c290dfc4acdf",
+        "type": "tab",
+        "label": "200750C",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "30726aa21fe635f7",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "a92781e99456632f",
+        "type": "ui_group",
+        "name": "Calc",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "e5cbf8ddd27a822c",
+        "type": "ui_group",
+        "name": "Calculator",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "0e7fe4be8c4869f6",
+        "type": "ui_spacer",
+        "name": "spacer",
+        "group": "e5cbf8ddd27a822c",
+        "order": 4,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "d01ce86b51b4c80c",
+        "type": "ui_spacer",
+        "name": "spacer",
+        "group": "e5cbf8ddd27a822c",
+        "order": 9,
+        "width": 1,
+        "height": 1
+    },
+    {
+        "id": "5fe6f7e90a5b750a",
+        "type": "ui_spacer",
+        "name": "spacer",
+        "group": "",
+        "order": 2,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "631f87c6a82fe8cc",
+        "type": "ui_spacer",
+        "name": "spacer",
+        "group": "",
+        "order": 4,
+        "width": 2,
+        "height": 1
+    },
+    {
+        "id": "048e80d5853fc8f0",
+        "type": "ui_group",
+        "name": "Map",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "095d4fac4c947811",
+        "type": "ui_group",
+        "name": "Testing",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": 12,
+        "collapse": false
+    },
+    {
+        "id": "a90200731c4e644b",
+        "type": "ui_tab",
+        "name": "Weather",
+        "icon": "dashboard",
+        "order": 2,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "bd847034644d210a",
+        "type": "ui_group",
+        "name": "Deaths",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "ded02d690c6fcd28",
+        "type": "ui_group",
+        "name": "Recovered",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "0e4af9fbc41b0b59",
+        "type": "ui_group",
+        "name": "Active",
+        "tab": "",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "fc570f07e43dd915",
+        "type": "ui_group",
+        "name": "Update",
+        "tab": "",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false
+    },
+    {
+        "id": "8336a82d8919cf67",
+        "type": "ui_group",
+        "name": "Form",
+        "tab": "",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "c780e8eb9a8f053b",
+        "type": "ui_group",
+        "name": "Input City/ Country",
+        "tab": "a90200731c4e644b",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "8921fefb87ab5cf4",
+        "type": "ui_group",
+        "name": "Warning Limits",
+        "tab": "a90200731c4e644b",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "962d593422fc7247",
+        "type": "ui_group",
+        "name": "Humidity",
+        "tab": "a90200731c4e644b",
+        "order": 8,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "05d40426c21c6527",
+        "type": "ui_group",
+        "name": "Pressure",
+        "tab": "a90200731c4e644b",
+        "order": 7,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "2fa90c37c7dd6e50",
+        "type": "ui_group",
+        "name": "Default",
+        "tab": "",
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "17283ec119cc0e94",
+        "type": "ui_group",
+        "name": "Temperature",
+        "tab": "a90200731c4e644b",
+        "order": 4,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "5085f525e1d98b64",
+        "type": "ui_group",
+        "name": "Wind",
+        "tab": "a90200731c4e644b",
+        "order": 5,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "243aea3586062a48",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-dark",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#05585c",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "reset": false
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#097479",
+                    "value": "#097479",
+                    "edited": true
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#05585c",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#099da5",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#05585c",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 5,
+                "gy": 5,
+                "cx": 5,
+                "cy": 5,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "6f8faaf37c383ee3",
+        "type": "ui_group",
+        "name": "Wind direction",
+        "tab": "a90200731c4e644b",
+        "order": 6,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "28e3172e0c1cc41c",
+        "type": "ui_group",
+        "name": "Description",
+        "tab": "a90200731c4e644b",
+        "order": 3,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "68ee9c88f51385e4",
+        "type": "ui_group",
+        "name": "Coordiantes",
+        "tab": "a90200731c4e644b",
+        "order": 9,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "6fd08f31812fa9c2",
+        "type": "openweathermap",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "wtype": "current",
+        "lon": "",
+        "lat": "",
+        "city": "",
+        "country": "",
+        "language": "en",
+        "x": 490,
+        "y": 160,
+        "wires": [
+            [
+                "871bd55740373057"
+            ]
+        ]
+    },
+    {
+        "id": "1f4a3c8f531c8a1d",
+        "type": "ui_form",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "label": "Country,City",
+        "group": "c780e8eb9a8f053b",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "country",
+                "value": "country",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "city",
+                "value": "city",
+                "type": "text",
+                "required": true,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "country": "",
+            "city": ""
+        },
+        "payload": "",
+        "submit": "submit",
+        "cancel": "cancel",
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "x": 150,
+        "y": 60,
+        "wires": [
+            [
+                "ee0648b3c0945675"
+            ]
+        ]
+    },
+    {
+        "id": "787d827193c6af94",
+        "type": "ui_form",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "label": "Coordiantes",
+        "group": "68ee9c88f51385e4",
+        "order": 0,
+        "width": 0,
+        "height": 0,
+        "options": [
+            {
+                "label": "Latitude",
+                "value": "Latitude",
+                "type": "text",
+                "required": true,
+                "rows": null
+            },
+            {
+                "label": "Longitude",
+                "value": "Longitude",
+                "type": "text",
+                "required": true,
+                "rows": null
+            }
+        ],
+        "formValue": {
+            "Latitude": "",
+            "Longitude": ""
+        },
+        "payload": "",
+        "submit": "submit",
+        "cancel": "cancel",
+        "topic": "topic",
+        "topicType": "msg",
+        "splitLayout": "",
+        "className": "",
+        "x": 170,
+        "y": 220,
+        "wires": [
+            [
+                "8d83e3bcbf29c32b"
+            ]
+        ]
+    },
+    {
+        "id": "871bd55740373057",
+        "type": "json",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "property": "payload",
+        "action": "obj",
+        "pretty": false,
+        "x": 590,
+        "y": 100,
+        "wires": [
+            [
+                "61be5621252c1468"
+            ]
+        ]
+    },
+    {
+        "id": "61be5621252c1468",
+        "type": "function",
+        "z": "a4c4c290dfc4acdf",
+        "name": "function ",
+        "func": "let temp = msg.payload.tempc\nlet pressure = msg.payload.pressure / 1000\nlet humidity = msg.payload.humidity\nlet speed_of_wind = msg.payload.windspeed\nlet direction_wind = msg.payload.winddirection\nlet description = msg.payload.description\nlet sunrise = new Date(msg.payload.sunrise)\nlet sunset = msg.payload.sunset\n\n\nreturn [{\n    payload: temp\n},\n{\n    payload: pressure\n},\n{\n    payload: humidity\n},\n{\n    payload: speed_of_wind\n},\n{\n    payload: direction_wind\n},\n{\n    payload: description\n},\n{\n    payload: sunrise\n},\n{\n    payload: sunset\n}\n]",
+        "outputs": 8,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 740,
+        "y": 100,
+        "wires": [
+            [
+                "1cd5accad717a2be"
+            ],
+            [
+                "108b11204040173b"
+            ],
+            [
+                "286f3b6e2e3dfa91"
+            ],
+            [
+                "5bc12704fcf0ee83"
+            ],
+            [
+                "14b6414dbdee12ca"
+            ],
+            [
+                "604ccd0f99abfed8"
+            ],
+            [
+                "079edd69d9b1d533"
+            ],
+            [
+                "fc57249346b96ed6"
+            ]
+        ]
+    },
+    {
+        "id": "1cd5accad717a2be",
+        "type": "ui_gauge",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "group": "17283ec119cc0e94",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "wave",
+        "title": "gauge",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 930,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "108b11204040173b",
+        "type": "ui_gauge",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "group": "05d40426c21c6527",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "wave",
+        "title": "gauge",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 930,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "286f3b6e2e3dfa91",
+        "type": "ui_gauge",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "group": "962d593422fc7247",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "gauge",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 930,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "5bc12704fcf0ee83",
+        "type": "ui_gauge",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "group": "5085f525e1d98b64",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "gtype": "gage",
+        "title": "gauge",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 930,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "14b6414dbdee12ca",
+        "type": "ui_gauge",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "group": "5085f525e1d98b64",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "gtype": "compass",
+        "title": "gauge",
+        "label": "units",
+        "format": "{{value}}",
+        "min": 0,
+        "max": 10,
+        "colors": [
+            "#00b500",
+            "#e6e600",
+            "#ca3838"
+        ],
+        "seg1": "",
+        "seg2": "",
+        "diff": false,
+        "className": "",
+        "x": 930,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "604ccd0f99abfed8",
+        "type": "ui_text",
+        "z": "a4c4c290dfc4acdf",
+        "group": "28e3172e0c1cc41c",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "City",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 930,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "079edd69d9b1d533",
+        "type": "ui_text",
+        "z": "a4c4c290dfc4acdf",
+        "group": "28e3172e0c1cc41c",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Sunrise",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 940,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "fc57249346b96ed6",
+        "type": "ui_text",
+        "z": "a4c4c290dfc4acdf",
+        "group": "28e3172e0c1cc41c",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "name": "",
+        "label": "Sunset",
+        "format": "{{msg.payload}}",
+        "layout": "row-left",
+        "className": "",
+        "style": false,
+        "font": "",
+        "fontSize": 16,
+        "color": "#000000",
+        "x": 940,
+        "y": 460,
+        "wires": []
+    },
+    {
+        "id": "02416cce105b7d64",
+        "type": "ui_text_input",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "label": "",
+        "tooltip": "",
+        "group": "8921fefb87ab5cf4",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "topic",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "msg",
+        "x": 900,
+        "y": 540,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "b847af3c0d255990",
+        "type": "ui_text_input",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "label": "",
+        "tooltip": "",
+        "group": "8921fefb87ab5cf4",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "mode": "text",
+        "delay": 300,
+        "topic": "topic",
+        "sendOnBlur": true,
+        "className": "",
+        "topicType": "msg",
+        "x": 500,
+        "y": 400,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ee0648b3c0945675",
+        "type": "function",
+        "z": "a4c4c290dfc4acdf",
+        "name": "function 1",
+        "func": "var city = msg.payload.city;\nvar country = msg.payload.country;\nreturn {\n    location: {\n        city: msg.payload.city,\n        country: msg.payload.country\n    }\n};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 300,
+        "y": 80,
+        "wires": [
+            [
+                "6fd08f31812fa9c2",
+                "8f812f39356d4677"
+            ]
+        ]
+    },
+    {
+        "id": "8d83e3bcbf29c32b",
+        "type": "function",
+        "z": "a4c4c290dfc4acdf",
+        "name": "function 2",
+        "func": "return {\n    location:{\n        lat:msg.payload.latitude,\n        lon:msg.payload.longtitude\n    }\n};",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 240,
+        "wires": [
+            [
+                "6fd08f31812fa9c2"
+            ]
+        ]
+    },
+    {
+        "id": "5ee7c8473cdb5818",
+        "type": "inject",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "bd7cc161feec54ad",
+        "type": "ui_button",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "group": "28e3172e0c1cc41c",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "AUDIO",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "speaker",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "topic",
+        "topicType": "msg",
+        "x": 1120,
+        "y": 360,
+        "wires": [
+            [
+                "e6b5db6d6854e808"
+            ]
+        ]
+    },
+    {
+        "id": "8f812f39356d4677",
+        "type": "debug",
+        "z": "a4c4c290dfc4acdf",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 480,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "e6b5db6d6854e808",
+        "type": "ui_audio",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "voice": "",
+        "always": "",
+        "x": 1300,
+        "y": 360,
+        "wires": []
+    },
+    {
+        "id": "d2e154118abcb8d9",
+        "type": "switch",
+        "z": "a4c4c290dfc4acdf",
+        "name": "",
+        "property": "payload",
+        "propertyType": "msg",
+        "rules": [
+            {
+                "t": "eq",
+                "v": "",
+                "vt": "str"
+            }
+        ],
+        "checkall": "true",
+        "repair": false,
+        "outputs": 1,
+        "x": 50,
+        "y": 140,
+        "wires": [
+            [
+                "1f4a3c8f531c8a1d",
+                "787d827193c6af94"
+            ]
+        ]
+    }
+]
